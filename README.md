@@ -8,12 +8,12 @@
 
 Sunucuya, hesap açmaya, ücretli API'ye ya da Node/Python kurulumuna gerek yoktur. Yükleme için güncel Chrome, Edge, Firefox veya Safari önerilir; XLSX içe aktarma tarayıcının ZIP sıkıştırmasını açma desteğine bağlıdır.
 
-## Öğretmen
-- Öğretmen alanında sınıf ve ünite seçin.
+## Öğretmen (v2.0)
+- Öğretmen alanında sınıf seçin, ardından quiz kapsamındaki üniteleri onay kutularıyla işaretleyin. Tümünü seç ve Temizle düğmeleri vardır. Hem hedefler hem seçenekler işaretli ünitelerden alınır. Üniteler arasında aynı İngilizce kelime ve tür tekrarlanmaz.
 - Varsayılan 20 EN→TR, 20 TR→EN ve 10 EN→EN tanım sorusu, 4 seçenek, A kitapçığıdır. Soru sayısı ve tür filtresi ayarlanabilir.
 - Seçenekler hedefle aynı türdedir. Dar ünite/tür havuzu 4 farklı seçenek veya istenen sayıda hedef sağlamıyorsa sistem uyarır; karışık tür eklemez.
 - Quiz önizlemesinde yeşil seçenek doğru cevaptır. Değiştir düğmesi ile benzersiz başka bir hedef seçilebilir.
-- Quiz PDF / Yazdır, anahtar PDF veya ikisini birlikte seçin. Yazdırma penceresinde hedef olarak PDF kaydet seçin. Büyük puntolu çıktı isteğe bağlıdır.
+- PDF düzeni: Otomatik (kompakt, yeterli olduğunda 1, standart 50 soruda 2 A4 sayfa), İki sayfa (çift taraflı yazdırma), Büyük puntolu (gerektiğinde daha çok sayfa). Quiz PDF indir, cevap anahtarı PDF veya her ikisini birlikte indirin. PDF doğrudan üretilir, tarayıcı yazdırma ayarlarından etkilenmez. PDF okuyucusunda A4, gerçek boyut / %100 ve çift taraflı uzun kenardan çevir seçenekleriyle yazdırabilirsiniz. Cevap anahtarı ayrı sayfadır.
 - Öğretmen paneli herkese açıktır; bu, statik GitHub Pages uygulamasıdır. Gerçek sınavı öğrencilerle aynı bağlantıda önceden paylaşmayın. Quiz üretildiği anda tarayıcı belleğindedir, sunucuya gitmez.
 
 ## Yeni kelime veya sınıf ekleme
@@ -30,7 +30,10 @@ Kartları çevir, kelimeyi dinle, test çöz, yaz, eşleştir, boşluk doldur ve
 İlerlemem bölümünden JSON yedeklemesi alınabilir. Veri yalnızca cihazın yerel tarayıcı depolamasında kalır. Tarayıcı depolaması silinirse ya da cihaz değişirse yedek yüklemek gerekir. İsim, numara ve üyelik istenmez. Seslendirme cihazdaki İngilizce sese bağlıdır. HTTPS üzerinden ilk çevrimiçi açılıştan sonra tarayıcı destekliyorsa site çevrimdışı çalışır ve ana ekrana eklenebilir.
 
 ## Kaynak ve kapsam
-9. sınıf ders kitabından sağlanan Theme 1 (50), Theme 2 (47), Theme 3 (42) = 139 madde. Theme 4 dahil edilmemiştir. Kaynakta "get dress" ifadesi standart İngilizce kullanımına göre "get dressed" yapılmış; tanımı da düzeltilmiştir. Türkçe karşılıklar bağlama göre hazırlanmıştır. İngilizce tanımlarda birkaç küçük yazım/dilbilgisi düzeltmesi yapılmıştır. Kaynaktaki milliyet ifadelerinin adj. ve n. etiketleri korunmuştur. Örnek cümleler çalışma amacıyla yeni yazılmıştır; her madde için örnek bulunmayabilir.
+9. sınıf ders kitabından sağlanan Theme 1 (50), Theme 2 (47), Theme 3 (42), Theme 4 (50), Theme 5 (46), Theme 6 (49), Theme 7 (50), Theme 8 (50) = 384 madde. Önceki 139 madde korunmuştur. Yeni PDF, üçüncü ünitenin son bölümünden başladığı için tekrar eden eski satırlar eklenmemiştir. Kaynakta sweet (n) olarak yazılmıştır, tanımının işaret ettiği sıfat anlamı için adj olarak düzeltilmiştir. Kaynakta "get dress" ifadesi standart İngilizce kullanımına göre "get dressed" yapılmış; tanımı da düzeltilmiştir. Türkçe karşılıklar bağlama göre hazırlanmıştır. İngilizce tanımlarda birkaç küçük yazım/dilbilgisi düzeltmesi yapılmıştır. Kaynaktaki milliyet ifadelerinin adj. ve n. etiketleri korunmuştur. Örnek cümleler çalışma amacıyla yeni yazılmıştır; her madde için örnek bulunmayabilir.
 
 ## Dosyalar
-index.html, style.css, engine.js (quiz kuralları), app.js (arayüz ve çalışma), xlsx.js (Excel okuyucu), data.js (yayın verisi), kelimeler.xlsx, data.json, manifest.webmanifest, sw.js ve ikonlar.
+index.html, style.css, engine.js (quiz kuralları), app.js (arayüz ve çalışma), xlsx.js (Excel okuyucu), quiz-pdf.js (çevrimdışı PDF motoru), pdf-fonts.js (PDF için gömülü DejaVu yazı tipleri), FONT-LICENSE.txt, data.js (yayın verisi), kelimeler.xlsx, data.json, manifest.webmanifest, sw.js ve ikonlar.
+
+## v1 kullanıcısı için güncelleme
+Eski ZIP dosyanızın yerine yeni ZIP içindeki tüm dosyaları yükleyin. Adres ve localStorage anahtarları değişmediği için aynı alan adındaki çalışma istatistikleri korunur. Daha önce Excel ile özel liste yüklediyseniz bu liste korunur; yeni 384 kelimelik yayımlanan listeyi kullanmak için Öğretmen > Orijinal liste düğmesine basın.

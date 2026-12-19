@@ -1249,5 +1249,2210 @@
     "tr": "iri yapılı; güçlü yapılı",
     "definition": "having a large, strong body",
     "example": "The athlete is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "accountant",
+    "pos": "n",
+    "tr": "muhasebeci",
+    "definition": "a person whose job involves keeping financial records for a business",
+    "example": "The ___ prepares financial reports."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "accounting firm",
+    "pos": "n",
+    "tr": "muhasebe şirketi",
+    "definition": "a company that helps clients with their financial records and taxes",
+    "example": "She works at an ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "advise",
+    "pos": "v",
+    "tr": "tavsiye etmek",
+    "definition": "to tell someone what to do based on knowledge or experience",
+    "example": "The teacher can ___ you."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "architect",
+    "pos": "n",
+    "tr": "mimar",
+    "definition": "a person who designs buildings and advises in their construction",
+    "example": "The ___ designed our house."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "architecture firm",
+    "pos": "n",
+    "tr": "mimarlık şirketi",
+    "definition": "a business where people design homes, offices, and other buildings",
+    "example": "He works for an ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "bank",
+    "pos": "n",
+    "tr": "banka",
+    "definition": "a place where people keep, borrow, or save money",
+    "example": "I went to the ___ to save money."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "bank clerk",
+    "pos": "n",
+    "tr": "banka memuru",
+    "definition": "an employee of a bank who receives and pays out money",
+    "example": "The ___ helped the customer."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "business office",
+    "pos": "n",
+    "tr": "iş ofisi",
+    "definition": "a room or building where people do office work for a business",
+    "example": "They met in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "business person",
+    "pos": "n",
+    "tr": "iş insanı",
+    "definition": "someone who works in business or owns a business",
+    "example": "She is a successful ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "check",
+    "pos": "v",
+    "tr": "kontrol etmek",
+    "definition": "to examine something to see if it is correct, safe or acceptable",
+    "example": "Please ___ the documents."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "clinic",
+    "pos": "n",
+    "tr": "klinik",
+    "definition": "a place where people go for medical treatment or advice",
+    "example": "He visited the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "computer programmer",
+    "pos": "n",
+    "tr": "bilgisayar programcısı",
+    "definition": "someone who writes programmes for computers to do tasks",
+    "example": "The ___ wrote a new program."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "content creator",
+    "pos": "n",
+    "tr": "içerik üreticisi",
+    "definition": "a person who creates digital content for websites or social media",
+    "example": "The ___ makes videos."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "counsel",
+    "pos": "v",
+    "tr": "profesyonel danışmanlık yapmak",
+    "definition": "to listen to someone and give professional advice",
+    "example": "The psychologist can ___ patients."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "cousin",
+    "pos": "n",
+    "tr": "kuzen",
+    "definition": "a child of a person's aunt or uncle",
+    "example": "My aunt's son is my ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "defend",
+    "pos": "v",
+    "tr": "savunmak",
+    "definition": "to try to prove in court that someone is not guilty",
+    "example": "A lawyer will ___ the client."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "design",
+    "pos": "v",
+    "tr": "tasarlamak",
+    "definition": "to make or draw plans for something, such as clothes or buildings",
+    "example": "They ___ new houses."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "develop",
+    "pos": "v",
+    "tr": "geliştirmek",
+    "definition": "to invent or create something new, like a product or service",
+    "example": "We want to ___ an app."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "digital marketer",
+    "pos": "n",
+    "tr": "dijital pazarlamacı",
+    "definition": "someone who uses the Internet to sell products or services",
+    "example": "The ___ promotes products online."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "IT company",
+    "pos": "n",
+    "tr": "bilişim şirketi",
+    "definition": "a company that creates computer systems and programmes",
+    "example": "He works for an ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "journalist",
+    "pos": "n",
+    "tr": "gazeteci",
+    "definition": "a person who writes for newspapers, magazines, or news websites",
+    "example": "The ___ interviewed the mayor."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "law firm",
+    "pos": "n",
+    "tr": "hukuk bürosu",
+    "definition": "a company where lawyers work and help people with legal problems",
+    "example": "She works at a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "lawyer",
+    "pos": "n",
+    "tr": "avukat",
+    "definition": "a person who gives legal advice and defends clients in court",
+    "example": "The ___ represented him in court."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "manage",
+    "pos": "v",
+    "tr": "yönetmek",
+    "definition": "to organise and control a business or employees",
+    "example": "She will ___ the team."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "nephew",
+    "pos": "n",
+    "tr": "erkek yeğen",
+    "definition": "the son of a person's sister or brother",
+    "example": "My brother's son is my ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "news agency",
+    "pos": "n",
+    "tr": "haber ajansı",
+    "definition": "an organisation that collects news and shares it with media",
+    "example": "The ___ collects news."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "niece",
+    "pos": "n",
+    "tr": "kız yeğen",
+    "definition": "the daughter of a person's sister or brother",
+    "example": "My sister's daughter is my ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "organise",
+    "pos": "v",
+    "tr": "düzenlemek",
+    "definition": "to arrange things in a clear and tidy way",
+    "example": "Please ___ the files."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "pharmacist",
+    "pos": "n",
+    "tr": "eczacı",
+    "definition": "a person whose job is to prepare and sell medicines",
+    "example": "The ___ explained the medicine."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "pharmacy",
+    "pos": "n",
+    "tr": "eczane",
+    "definition": "a shop that sells medicines",
+    "example": "I bought medicine at the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "photographer",
+    "pos": "n",
+    "tr": "fotoğrafçı",
+    "definition": "a person who takes photographs, either as a job or hobby",
+    "example": "The ___ took our pictures."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "photography studio",
+    "pos": "n",
+    "tr": "fotoğraf stüdyosu",
+    "definition": "a place with equipment for taking professional photos",
+    "example": "We went to a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "promote",
+    "pos": "v",
+    "tr": "tanıtmak; reklamını yapmak",
+    "definition": "to help sell or advertise a product, service, etc.",
+    "example": "They ___ their new product."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "psychologist",
+    "pos": "n",
+    "tr": "psikolog",
+    "definition": "someone who studies the human mind, feelings, and behaviour",
+    "example": "The ___ studies human behaviour."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "publish",
+    "pos": "v",
+    "tr": "yayımlamak",
+    "definition": "to print or put something online for others to read",
+    "example": "They will ___ the article."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "relative",
+    "pos": "n",
+    "tr": "akraba",
+    "definition": "a member of a person's family",
+    "example": "She is a close ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "report",
+    "pos": "v",
+    "tr": "haber yapmak; bildirmek",
+    "definition": "to share facts about an event in newspapers, TV, or online",
+    "example": "Journalists ___ the news."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "research",
+    "pos": "v",
+    "tr": "araştırmak",
+    "definition": "to study something carefully and try to discover new facts about it",
+    "example": "Scientists ___ new treatments."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "science lab",
+    "pos": "n",
+    "tr": "fen laboratuvarı",
+    "definition": "a room or place used for science experiments and studies",
+    "example": "We did the experiment in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "scientist",
+    "pos": "n",
+    "tr": "bilim insanı",
+    "definition": "an expert in natural sciences like physics, chemistry, or biology",
+    "example": "The ___ studies plants."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "security guard",
+    "pos": "n",
+    "tr": "güvenlik görevlisi",
+    "definition": "a person whose job is to protect a place, such as a store or museum",
+    "example": "The ___ protects the museum."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "serve",
+    "pos": "v",
+    "tr": "hizmet etmek",
+    "definition": "to help a customer or sell them something in a shop",
+    "example": "Shop assistants ___ customers."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "shoot",
+    "pos": "v",
+    "tr": "çekmek (fotoğraf/video)",
+    "definition": "to use a camera to record a video or take a photograph",
+    "example": "They will ___ a video."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "shopping centre",
+    "pos": "n",
+    "tr": "alışveriş merkezi",
+    "definition": "a group of shops or stores in one area",
+    "example": "Let's go to the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "social media platform",
+    "pos": "n",
+    "tr": "sosyal medya platformu",
+    "definition": "a website or app for sharing photos, videos, and messages",
+    "example": "She shares photos on a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "stepdaughter",
+    "pos": "n",
+    "tr": "üvey kız evlat",
+    "definition": "a husband's or wife's daughter from an earlier relationship",
+    "example": "His wife's daughter is his ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "stepfather",
+    "pos": "n",
+    "tr": "üvey baba",
+    "definition": "the husband of a mother who is not the child's biological father",
+    "example": "Her mother's husband is her ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "stepmother",
+    "pos": "n",
+    "tr": "üvey anne",
+    "definition": "the wife of a father who is not the child's biological mother",
+    "example": "His father's wife is his ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "stepson",
+    "pos": "n",
+    "tr": "üvey erkek evlat",
+    "definition": "the son of a person's husband or wife from an earlier relationship",
+    "example": "Her husband's son is her ___."
+  },
+  {
+    "grade": 9,
+    "unit": 4,
+    "en": "virtual assistant",
+    "pos": "n",
+    "tr": "sanal asistan",
+    "definition": "a person who works online to help a person or a company",
+    "example": "The ___ helps clients online."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "basin",
+    "pos": "n",
+    "tr": "lavabo",
+    "definition": "a large bowl in the bathroom to wash face, hands, etc.",
+    "example": "Wash your hands in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "bathtub",
+    "pos": "n",
+    "tr": "küvet",
+    "definition": "a large container to take a bath in",
+    "example": "The bathroom has a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "bathroom",
+    "pos": "n",
+    "tr": "banyo",
+    "definition": "a room in which there is a bath, a basin, and a toilet",
+    "example": "The ___ is upstairs."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "bedside table",
+    "pos": "n",
+    "tr": "komodin",
+    "definition": "a small table next to a bed",
+    "example": "My lamp is on the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "block of flats",
+    "pos": "n",
+    "tr": "apartman",
+    "definition": "a tall building with many apartments or offices",
+    "example": "They live in a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "brush",
+    "pos": "v",
+    "tr": "fırçalamak",
+    "definition": "to clean, polish, or make something smooth with a brush",
+    "example": "I ___ my teeth."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "bungalow",
+    "pos": "n",
+    "tr": "tek katlı ev",
+    "definition": "a one-level house",
+    "example": "They live in a small ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "carpet",
+    "pos": "n",
+    "tr": "halı",
+    "definition": "a thick covering used on the floor",
+    "example": "There is a ___ on the floor."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "coffee table",
+    "pos": "n",
+    "tr": "sehpa",
+    "definition": "a small table near a sofa to put magazines, cups, etc.",
+    "example": "The cups are on the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "cooker",
+    "pos": "n",
+    "tr": "ocak",
+    "definition": "equipment for cooking food",
+    "example": "Put the pan on the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "corridor",
+    "pos": "n",
+    "tr": "koridor",
+    "definition": "a long, narrow passage in a building",
+    "example": "Walk along the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "cottage",
+    "pos": "n",
+    "tr": "kır evi",
+    "definition": "a small house, especially in the country",
+    "example": "They rented a ___ in the countryside."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "cupboard",
+    "pos": "n",
+    "tr": "dolap",
+    "definition": "a storage space with doors, used for dishes or food",
+    "example": "The plates are in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "cushion",
+    "pos": "n",
+    "tr": "minder; kırlent",
+    "definition": "a cloth bag filled with soft materials, especially used on a sofa",
+    "example": "There is a ___ on the sofa."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "curtain",
+    "pos": "n",
+    "tr": "perde",
+    "definition": "a piece of cloth which is used to cover a window",
+    "example": "Close the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "detached house",
+    "pos": "n",
+    "tr": "müstakil ev",
+    "definition": "a house that stands alone, not joined to another house",
+    "example": "They bought a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "dining room",
+    "pos": "n",
+    "tr": "yemek odası",
+    "definition": "a room in a house or hotel that is used for eating meals in",
+    "example": "We eat in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "dishwasher",
+    "pos": "n",
+    "tr": "bulaşık makinesi",
+    "definition": "a machine for washing plates, cups, etc.",
+    "example": "Put the dishes in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "downstairs",
+    "pos": "n",
+    "tr": "alt kat",
+    "definition": "on the lower floor of a building",
+    "example": ""
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "freezer",
+    "pos": "n",
+    "tr": "dondurucu",
+    "definition": "electrical equipment to store food for a long time",
+    "example": "Keep the ice cream in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "fridge",
+    "pos": "n",
+    "tr": "buzdolabı",
+    "definition": "electrical equipment to keep food cool and fresh",
+    "example": "The milk is in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "garage",
+    "pos": "n",
+    "tr": "garaj",
+    "definition": "a building for keeping one or more cars or other vehicles in",
+    "example": "The car is in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "hall",
+    "pos": "n",
+    "tr": "giriş holü",
+    "definition": "an entrance area or a main passage in a building",
+    "example": "Leave your shoes in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "harmonious",
+    "pos": "adj",
+    "tr": "uyumlu",
+    "definition": "looking or feeling pleasant together",
+    "example": "The colours look ___ together."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "hoover",
+    "pos": "n",
+    "tr": "elektrik süpürgesi",
+    "definition": "a machine to clean floors, carpets, etc. by taking in dirt and dust",
+    "example": "Use the ___ to clean the carpet."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "iron",
+    "pos": "v",
+    "tr": "ütülemek",
+    "definition": "to make clothes, etc. smooth by using an iron",
+    "example": "I need to ___ my shirt."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "oven",
+    "pos": "n",
+    "tr": "fırın",
+    "definition": "a cooker in which food is cooked or heated",
+    "example": "Put the cake in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "penthouse",
+    "pos": "n",
+    "tr": "lüks çatı katı dairesi",
+    "definition": "an expensive and luxurious flat at the top of a tall building",
+    "example": "They live in a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "pillow",
+    "pos": "n",
+    "tr": "yastık",
+    "definition": "a cloth bag filled with soft materials, especially used in bed",
+    "example": "I need a soft ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "prepare the table",
+    "pos": "v",
+    "tr": "sofrayı hazırlamak",
+    "definition": "to make the dishes and utensils ready before a meal",
+    "example": "Please ___ for dinner."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "relax",
+    "pos": "v",
+    "tr": "rahatlamak; dinlenmek",
+    "definition": "to rest and feel calm",
+    "example": "I ___ after work."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "rug",
+    "pos": "n",
+    "tr": "kilim; küçük halı",
+    "definition": "a small carpet to cover a floor",
+    "example": "There is a small ___ by the door."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "semi-detached house",
+    "pos": "n",
+    "tr": "ikiz ev; bir duvarı bitişik ev",
+    "definition": "a house which is joined to another house by a wall on one side",
+    "example": "They live in a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "shower",
+    "pos": "n",
+    "tr": "duş",
+    "definition": "a place to stand and wash yourself under falling water",
+    "example": "The bathroom has a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "spacious",
+    "pos": "adj",
+    "tr": "ferah; geniş",
+    "definition": "large and with plenty of space",
+    "example": "The living room is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "stylish",
+    "pos": "adj",
+    "tr": "şık",
+    "definition": "fashionable and attractive",
+    "example": "The furniture looks ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "terrace",
+    "pos": "n",
+    "tr": "teras",
+    "definition": "an area outside a house to sit, eat, and enjoy the sun",
+    "example": "We sat on the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "terraced house",
+    "pos": "n",
+    "tr": "sıra ev; bitişik nizam ev",
+    "definition": "a house that is one of a row of houses that are joined together",
+    "example": "They bought a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "tidy up",
+    "pos": "v",
+    "tr": "toparlamak; düzenlemek",
+    "definition": "to clean and organise things",
+    "example": "Please ___ your room."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "toilet",
+    "pos": "n",
+    "tr": "tuvalet",
+    "definition": "a room to get rid of body waste",
+    "example": "Where is the ___?"
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "upstairs",
+    "pos": "n",
+    "tr": "üst kat",
+    "definition": "on the upper floor of a building",
+    "example": ""
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "utility room",
+    "pos": "n",
+    "tr": "çamaşır ve hizmet odası",
+    "definition": "a room for laundry and household equipment",
+    "example": "The washing machine is in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "villa",
+    "pos": "n",
+    "tr": "villa",
+    "definition": "a house in the country with a large garden",
+    "example": "They rented a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "wardrobe",
+    "pos": "n",
+    "tr": "gardırop",
+    "definition": "a large cupboard for hanging clothes in",
+    "example": "Hang your coat in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "wash the dishes",
+    "pos": "v",
+    "tr": "bulaşıkları yıkamak",
+    "definition": "to make plates, pots, etc. clean by using water and soap",
+    "example": "I ___ after dinner."
+  },
+  {
+    "grade": 9,
+    "unit": 5,
+    "en": "wash/do the laundry",
+    "pos": "v",
+    "tr": "çamaşır yıkamak",
+    "definition": "to make clothes, sheets, etc. clean by using water and detergent",
+    "example": ""
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "aubergine",
+    "pos": "n",
+    "tr": "patlıcan",
+    "definition": "a vegetable with shiny dark purple skin that is soft and white inside",
+    "example": "We cooked an ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "barbecue",
+    "pos": "n",
+    "tr": "mangal; barbekü",
+    "definition": "an outdoor meal or party when food is cooked in this way",
+    "example": "We had a ___ in the garden."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "beef",
+    "pos": "n",
+    "tr": "sığır eti",
+    "definition": "meat that comes from a cow",
+    "example": "They cooked ___ for dinner."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "biscuit",
+    "pos": "n",
+    "tr": "bisküvi",
+    "definition": "a small flat dry cake for one person, usually sweet",
+    "example": "I ate a ___ with tea."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "bitter",
+    "pos": "adj",
+    "tr": "acımsı (tat)",
+    "definition": "having a strong, unpleasant taste; not sweet",
+    "example": "This coffee tastes ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "burger",
+    "pos": "n",
+    "tr": "burger; hamburger",
+    "definition": "a dish consisting of a flat round cake of minced beef",
+    "example": "He ordered a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "cereal",
+    "pos": "n",
+    "tr": "tahıl",
+    "definition": "a plant that is grown to produce grain",
+    "example": "Wheat is a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "coconut",
+    "pos": "n",
+    "tr": "Hindistan cevizi",
+    "definition": "a large fruit like a nut with a thick, hard, brown shell covered in fibre",
+    "example": "We drank ___ water."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "courgette",
+    "pos": "n",
+    "tr": "kabak",
+    "definition": "a long vegetable with dark green skin that is white inside",
+    "example": "Slice the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "couscous",
+    "pos": "n",
+    "tr": "kuskus",
+    "definition": "a food, originally from North Africa, consisting of crushed wheat",
+    "example": "She served ___ with vegetables."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "crack",
+    "pos": "v",
+    "tr": "çatlatmak; kırmak",
+    "definition": "to break without dividing into separate parts",
+    "example": "___ the egg into the bowl."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "creamy",
+    "pos": "adj",
+    "tr": "kremamsı; kremalı",
+    "definition": "thick and smooth like cream; containing a lot of cream",
+    "example": "The soup is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "cuisine",
+    "pos": "n",
+    "tr": "mutfak (yemek kültürü)",
+    "definition": "a style of cooking",
+    "example": "Italian ___ is popular."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "curry",
+    "pos": "n",
+    "tr": "köri soslu yemek",
+    "definition": "a South Asian dish of meat, vegetables, etc. with a hot spicy sauce",
+    "example": "They ate chicken ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "dessert",
+    "pos": "n",
+    "tr": "tatlı",
+    "definition": "sweet food eaten at the end of a meal",
+    "example": "We had ice cream for ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "dish",
+    "pos": "n",
+    "tr": "yemek kabı; tabak",
+    "definition": "a flat shallow container for cooking food in or serving it from",
+    "example": "Put the food in a serving ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "duck",
+    "pos": "n",
+    "tr": "ördek",
+    "definition": "a common bird that lives on or near water and has short legs",
+    "example": "A ___ swims in the pond."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "fair",
+    "pos": "n",
+    "tr": "fuar",
+    "definition": "an event at which people show and sell their goods",
+    "example": "We visited a food ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "falafel",
+    "pos": "n",
+    "tr": "falafel; nohut köftesi",
+    "definition": "a Middle Eastern dish with small balls formed from chickpeas",
+    "example": "They ate ___ in a wrap."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "feast",
+    "pos": "n",
+    "tr": "dinî bayram; şölen",
+    "definition": "a day or period of time when there is a religious festival",
+    "example": "They celebrated the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "giant",
+    "pos": "adj",
+    "tr": "devasa",
+    "definition": "very large; much larger or more important than similar things",
+    "example": "They baked a ___ cake."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "herb",
+    "pos": "n",
+    "tr": "ot; aromatik bitki",
+    "definition": "a plant whose leaves, flowers or seeds are used to add taste to food",
+    "example": "Basil is a fragrant ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "hot",
+    "pos": "adj",
+    "tr": "acı (baharatlı)",
+    "definition": "having peppers and spices that produce a burning feeling in your mouth",
+    "example": "The chilli sauce is very ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "ingredient",
+    "pos": "n",
+    "tr": "malzeme (yemek)",
+    "definition": "a food that is used with other foods in the preparation of a dish",
+    "example": "Flour is the main ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "juicy",
+    "pos": "adj",
+    "tr": "sulu",
+    "definition": "containing a lot of juice and good to eat",
+    "example": "The orange is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "kebab",
+    "pos": "n",
+    "tr": "kebap",
+    "definition": "small pieces of meat cooked on a wooden or metal stick",
+    "example": "We ordered a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "lamb chop",
+    "pos": "n",
+    "tr": "kuzu pirzola",
+    "definition": "a small cut of meat including part of a rib",
+    "example": "She grilled a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "local",
+    "pos": "adj",
+    "tr": "yerel",
+    "definition": "belonging to or connected with the particular place or area",
+    "example": "We buy ___ products."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "mushroom",
+    "pos": "n",
+    "tr": "mantar",
+    "definition": "a fungus with a round flat head and short stem",
+    "example": "Add a sliced ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "noodle",
+    "pos": "n",
+    "tr": "erişte",
+    "definition": "a long thin piece of pasta",
+    "example": "The soup contains a thin ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "pasta",
+    "pos": "n",
+    "tr": "makarna",
+    "definition": "any of various flour-and-egg food preparations of Italian origin",
+    "example": "We cooked ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "pineapple",
+    "pos": "n",
+    "tr": "ananas",
+    "definition": "a large tropical fruit with thick rough skin and stiff leaves on top",
+    "example": "I sliced a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "regional",
+    "pos": "adj",
+    "tr": "bölgesel",
+    "definition": "relating to a region",
+    "example": "We tried ___ dishes."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "salmon",
+    "pos": "n",
+    "tr": "somon balığı",
+    "definition": "a large fish that has silver skin and is pink inside",
+    "example": "We cooked ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "salty",
+    "pos": "adj",
+    "tr": "tuzlu",
+    "definition": "containing or tasting of salt",
+    "example": "The chips are too ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "savoury",
+    "pos": "adj",
+    "tr": "lezzetli; hoş aromalı",
+    "definition": "having a pleasant taste or smell",
+    "example": "The dish has a ___ flavour."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "seafood",
+    "pos": "n",
+    "tr": "deniz ürünleri",
+    "definition": "fish and sea creatures that can be eaten, especially shellfish",
+    "example": "The restaurant serves ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "sour",
+    "pos": "adj",
+    "tr": "ekşi",
+    "definition": "having a taste like that of a lemon or of fruit that is not ready to eat",
+    "example": "Lemons taste ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "spicy",
+    "pos": "adj",
+    "tr": "baharatlı",
+    "definition": "having a strong taste because spices have been added to it",
+    "example": "The meal is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "spinach",
+    "pos": "n",
+    "tr": "ıspanak",
+    "definition": "a vegetable with large, dark-green leaves",
+    "example": "We cooked ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "stall",
+    "pos": "n",
+    "tr": "tezgâh; satış standı",
+    "definition": "a table or small shop with an open front that people sell things",
+    "example": "We bought fruit from a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "stew",
+    "pos": "n",
+    "tr": "yahni",
+    "definition": "a dish of meat and vegetables cooked slowly in a container",
+    "example": "She made a beef ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "stir",
+    "pos": "v",
+    "tr": "karıştırmak",
+    "definition": "to move a liquid or substance around, using a spoon",
+    "example": "___ the soup slowly."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "sweet",
+    "pos": "adj",
+    "tr": "tatlı (şekerli)",
+    "definition": "containing, or tasting as if it contains, a lot of sugar",
+    "example": "The cake is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "sweetcorn",
+    "pos": "n",
+    "tr": "tatlı mısır",
+    "definition": "the yellow seeds of a type of maize plant",
+    "example": "Add ___ to the salad."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "tacos",
+    "pos": "n",
+    "tr": "tako",
+    "definition": "a type of Mexican food; a fried pancake that is folded over",
+    "example": "They ordered ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "taste",
+    "pos": "v",
+    "tr": "tadı olmak; tadı gelmek",
+    "definition": "to have a particular flavour",
+    "example": "The apples ___ sweet."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "tender",
+    "pos": "adj",
+    "tr": "yumuşak (yiyecek)",
+    "definition": "of food, easy to bite through and cut",
+    "example": "The meat is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 6,
+    "en": "tuna",
+    "pos": "n",
+    "tr": "ton balığı",
+    "definition": "a large sea fish that is used for food",
+    "example": "We ate a ___ sandwich."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "affect",
+    "pos": "v",
+    "tr": "etkilemek",
+    "definition": "to cause a change in someone or something",
+    "example": "Pollution can ___ animals."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "air pollution",
+    "pos": "phr",
+    "tr": "hava kirliliği",
+    "definition": "dirty or harmful things in the air that can hurt living things",
+    "example": "Cars contribute to ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "Asian elephant",
+    "pos": "n",
+    "tr": "Asya fili",
+    "definition": "a large animal of Asia that has big ears and a long nose",
+    "example": "The ___ has a long trunk."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "be at risk",
+    "pos": "phr",
+    "tr": "risk altında olmak",
+    "definition": "to be in a bad or unsafe situation",
+    "example": "Some animals may ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "breed",
+    "pos": "v",
+    "tr": "üremek",
+    "definition": "of animals, to have babies",
+    "example": "These animals ___ in spring."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "cheetah",
+    "pos": "n",
+    "tr": "çita",
+    "definition": "a big spotted cat that runs very fast",
+    "example": "The ___ runs very fast."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "chimpanzee",
+    "pos": "n",
+    "tr": "şempanze",
+    "definition": "an animal with no tail that lives in forests and uses its hands",
+    "example": "A ___ can use tools."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "dedicated",
+    "pos": "adj",
+    "tr": "kendini adamış",
+    "definition": "working hard at something because you care about it",
+    "example": "She is a ___ volunteer."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "desert",
+    "pos": "n",
+    "tr": "çöl",
+    "definition": "a large, hot, dry area of land with very few plants",
+    "example": "Camels live in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "disease",
+    "pos": "n",
+    "tr": "hastalık",
+    "definition": "an illness",
+    "example": "The doctor treats the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "dolphin",
+    "pos": "n",
+    "tr": "yunus",
+    "definition": "a smart sea animal with a long nose and a curved fin on its back",
+    "example": "A ___ swims in the sea."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "donate",
+    "pos": "v",
+    "tr": "bağış yapmak",
+    "definition": "to give something, especially money, to those who need it",
+    "example": "We ___ money to charity."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "existence",
+    "pos": "n",
+    "tr": "varoluş; var olma",
+    "definition": "the state of being alive",
+    "example": "Water is essential for our ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "food source",
+    "pos": "phr",
+    "tr": "besin kaynağı",
+    "definition": "something that animals or people eat to stay alive",
+    "example": "Grass is a ___ for cows."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "grassland",
+    "pos": "n",
+    "tr": "otlak; çayır",
+    "definition": "a large area of land with low, green plants",
+    "example": "Zebras live in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "great white shark",
+    "pos": "n",
+    "tr": "büyük beyaz köpek balığı",
+    "definition": "a very large ocean animal with a white belly and sharp teeth",
+    "example": "The ___ has sharp teeth."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "habitat loss",
+    "pos": "n",
+    "tr": "yaşam alanı kaybı",
+    "definition": "the disappearance of the natural home of animals or plants",
+    "example": "Deforestation causes ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "hide",
+    "pos": "v",
+    "tr": "saklanmak",
+    "definition": "to go to a place where no one can see you",
+    "example": "Small animals ___ from predators."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "hunt",
+    "pos": "v",
+    "tr": "avlamak",
+    "definition": "to go after animals to catch them",
+    "example": "Lions ___ for food."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "illegal",
+    "pos": "adj",
+    "tr": "yasa dışı",
+    "definition": "not allowed by law",
+    "example": "It is ___ to hunt these animals."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "jungle",
+    "pos": "n",
+    "tr": "sık tropikal orman",
+    "definition": "a thick forest in a hot place with lots of plants and animals",
+    "example": "Monkeys live in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "lessen",
+    "pos": "v",
+    "tr": "azaltmak; hafifletmek",
+    "definition": "to make something smaller or weaker",
+    "example": "We must ___ the impact."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "marine pollution",
+    "pos": "phr",
+    "tr": "deniz kirliliği",
+    "definition": "dirty or harmful things in the sea that can hurt living things",
+    "example": "Plastic causes ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "need",
+    "pos": "v",
+    "tr": "ihtiyaç duymak",
+    "definition": "to have to have something to live or do something",
+    "example": "Animals ___ water."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "ocean",
+    "pos": "n",
+    "tr": "okyanus",
+    "definition": "one of the five main areas of sea",
+    "example": "The Pacific is an ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "overfishing",
+    "pos": "n",
+    "tr": "aşırı balık avlama",
+    "definition": "the act of catching too many fish so there are not enough left",
+    "example": "___ threatens fish populations."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "overhunting",
+    "pos": "n",
+    "tr": "aşırı avlanma",
+    "definition": "the act of catching too many wild animals so there are fewer left",
+    "example": "___ threatens wildlife."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "panda",
+    "pos": "n",
+    "tr": "panda",
+    "definition": "a large, black and white animal that lives in forests in China",
+    "example": "The ___ eats bamboo."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "penguin",
+    "pos": "n",
+    "tr": "penguen",
+    "definition": "a large, black and white sea bird that swims and cannot fly",
+    "example": "A ___ cannot fly."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "polar bear",
+    "pos": "n",
+    "tr": "kutup ayısı",
+    "definition": "a large, white bear that lives in the Arctic",
+    "example": "The ___ lives in the Arctic."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "population",
+    "pos": "n",
+    "tr": "popülasyon; nüfus",
+    "definition": "the number of a species that lives in a particular area",
+    "example": "The tiger ___ is falling."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "prevent",
+    "pos": "v",
+    "tr": "önlemek",
+    "definition": "to stop something happening",
+    "example": "We must ___ pollution."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "produce",
+    "pos": "v",
+    "tr": "üretmek",
+    "definition": "to create something",
+    "example": "Plants ___ oxygen."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "protect",
+    "pos": "v",
+    "tr": "korumak",
+    "definition": "to keep someone or something from danger or harm",
+    "example": "We must ___ wildlife."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "rainforest",
+    "pos": "n",
+    "tr": "yağmur ormanı",
+    "definition": "a hot and wet area with tall trees, thick plants, and many animals",
+    "example": "Many species live in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "reduce",
+    "pos": "v",
+    "tr": "azaltmak",
+    "definition": "to make something less",
+    "example": "We should ___ waste."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "renewable",
+    "pos": "adj",
+    "tr": "yenilenebilir",
+    "definition": "that you can use again and again because nature makes more of it",
+    "example": "Solar energy is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "safety",
+    "pos": "n",
+    "tr": "güvenlik",
+    "definition": "the state of being away from harm or danger",
+    "example": "We care about animal ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "save",
+    "pos": "v",
+    "tr": "kurtarmak",
+    "definition": "to take someone or something away from danger",
+    "example": "We can ___ injured animals."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "sea turtle",
+    "pos": "n",
+    "tr": "deniz kaplumbağası",
+    "definition": "a large ocean animal with a hard shell and flippers for swimming",
+    "example": "A ___ has a hard shell."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "shelter",
+    "pos": "n",
+    "tr": "barınak",
+    "definition": "a place that keeps an animal safe from weather or danger",
+    "example": "The animal needs a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "support",
+    "pos": "v",
+    "tr": "desteklemek",
+    "definition": "to agree with something and help it happen",
+    "example": "We ___ conservation projects."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "survival",
+    "pos": "n",
+    "tr": "hayatta kalma",
+    "definition": "the state of continuing to live, especially after a dangerous situation",
+    "example": "Food is necessary for ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "survive",
+    "pos": "v",
+    "tr": "hayatta kalmak",
+    "definition": "to keep living after something hard or dangerous",
+    "example": "Animals need water to ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "threaten",
+    "pos": "v",
+    "tr": "tehdit etmek",
+    "definition": "to be a danger to something",
+    "example": "Fires ___ forests."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "tiger",
+    "pos": "n",
+    "tr": "kaplan",
+    "definition": "a large wild cat that has yellow fur with black lines on it",
+    "example": "A ___ has black stripes."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "volunteer",
+    "pos": "n",
+    "tr": "gönüllü",
+    "definition": "someone who does work to help others without asking for money",
+    "example": "A ___ helps the animals."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "whale",
+    "pos": "n",
+    "tr": "balina",
+    "definition": "a very large sea animal that breathes air and often sings underwater",
+    "example": "A ___ breathes air."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "wildlife",
+    "pos": "n",
+    "tr": "yaban hayatı",
+    "definition": "animals and other living things that live freely in nature",
+    "example": "We must protect ___."
+  },
+  {
+    "grade": 9,
+    "unit": 7,
+    "en": "woodland",
+    "pos": "n",
+    "tr": "ağaçlık alan",
+    "definition": "an area with many trees and plants but smaller than a forest",
+    "example": "Birds live in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "action",
+    "pos": "n",
+    "tr": "aksiyon filmi",
+    "definition": "a type of film with lots of exciting events",
+    "example": "We watched an ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "actor",
+    "pos": "n",
+    "tr": "erkek oyuncu",
+    "definition": "a man who plays a character in a film or play",
+    "example": "The ___ played the hero."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "actress",
+    "pos": "n",
+    "tr": "kadın oyuncu",
+    "definition": "a woman who plays a character in a film or play",
+    "example": "The ___ won an award."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "adapt",
+    "pos": "v",
+    "tr": "uyum sağlamak",
+    "definition": "to change to fit a new place, time, or conditions",
+    "example": "We must ___ to change."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "adventure",
+    "pos": "n",
+    "tr": "macera filmi",
+    "definition": "a film with exciting journeys, action, and new experiences",
+    "example": "They watched an ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "alien invasion",
+    "pos": "n",
+    "tr": "uzaylı istilası filmi",
+    "definition": "a film where aliens attack Earth and people try to stop them",
+    "example": "The ___ film was exciting."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "artificial",
+    "pos": "adj",
+    "tr": "yapay",
+    "definition": "made or produced by people, not natural",
+    "example": "The park has an ___ lake."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "biographical",
+    "pos": "adj",
+    "tr": "biyografik",
+    "definition": "a film that tells the story of a real person",
+    "example": "We watched a ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "cartoon",
+    "pos": "n",
+    "tr": "çizgi film",
+    "definition": "a film made with drawings or animation instead of real people",
+    "example": "The children watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "comedy",
+    "pos": "n",
+    "tr": "komedi",
+    "definition": "a film or play with funny characters and a happy ending",
+    "example": "We laughed at the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "control",
+    "pos": "v",
+    "tr": "kontrol etmek; denetlemek",
+    "definition": "to make something work in the desired way",
+    "example": "The pilot can ___ the plane."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "crew",
+    "pos": "n",
+    "tr": "film ekibi",
+    "definition": "a group of people who work together on a film or TV show",
+    "example": "The film ___ arrived early."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "detective film",
+    "pos": "n",
+    "tr": "dedektif filmi",
+    "definition": "a film where a detective finds clues and solves crimes",
+    "example": "We watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "director",
+    "pos": "n",
+    "tr": "yönetmen",
+    "definition": "a person who tells actors how to act in a movie or play",
+    "example": "The ___ guided the actors."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "discover",
+    "pos": "v",
+    "tr": "keşfetmek",
+    "definition": "to find something new or unknown",
+    "example": "They hope to ___ new planets."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "discovery",
+    "pos": "n",
+    "tr": "keşif",
+    "definition": "the process of finding a new fact, an object, or a place",
+    "example": "The ___ surprised scientists."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "documentary",
+    "pos": "n",
+    "tr": "belgesel",
+    "definition": "a film that gives facts and information about a subject",
+    "example": "We watched a wildlife ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "epic",
+    "pos": "adj",
+    "tr": "destansı",
+    "definition": "about a long journey with many challenges",
+    "example": "It was an ___ story."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "explore",
+    "pos": "v",
+    "tr": "keşfe çıkmak; araştırmak",
+    "definition": "to travel to new places to learn about them",
+    "example": "Astronauts ___ space."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "family film",
+    "pos": "n",
+    "tr": "aile filmi",
+    "definition": "a film with fun stories for people of all ages",
+    "example": "We watched a ___ together."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "film",
+    "pos": "n",
+    "tr": "film",
+    "definition": "a story told with moving pictures and sound on a screen",
+    "example": "Let's watch a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "futuristic",
+    "pos": "adj",
+    "tr": "geleceğe ait; fütüristik",
+    "definition": "something that shows what life could be like in the future",
+    "example": "The city looks ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "global",
+    "pos": "adj",
+    "tr": "küresel",
+    "definition": "relating to the whole world",
+    "example": "Climate change is a ___ issue."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "historical film",
+    "pos": "n",
+    "tr": "tarihî film",
+    "definition": "a type of film about people and events in the past",
+    "example": "We watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "horrific",
+    "pos": "adj",
+    "tr": "dehşet verici",
+    "definition": "extremely bad and making you feel shocked or frightened",
+    "example": "The accident was ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "horror",
+    "pos": "n",
+    "tr": "korku filmi",
+    "definition": "a film with frightening scenes and scary characters",
+    "example": "He enjoys ___ films."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "intelligent",
+    "pos": "adj",
+    "tr": "zeki",
+    "definition": "able to learn and understand things easily",
+    "example": "The robot is ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "invent",
+    "pos": "v",
+    "tr": "icat etmek",
+    "definition": "to create something new",
+    "example": "Scientists can ___ new devices."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "invention",
+    "pos": "n",
+    "tr": "icat",
+    "definition": "something newly designed or created",
+    "example": "The telephone was an important ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "legendary",
+    "pos": "adj",
+    "tr": "efsanevi",
+    "definition": "very famous and admired or spoken about",
+    "example": "He is a ___ actor."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "martial arts film",
+    "pos": "n",
+    "tr": "dövüş sanatları filmi",
+    "definition": "a film where characters fight using skills like karate or kung fu",
+    "example": "They watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "musical",
+    "pos": "n",
+    "tr": "müzikal",
+    "definition": "a film where characters sing songs to tell the story",
+    "example": "The actors sing in the ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "mystery",
+    "pos": "n",
+    "tr": "gizem filmi; gizem",
+    "definition": "a film or story with a surprise ending that explains strange events",
+    "example": "The ___ had a surprising ending."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "myth",
+    "pos": "n",
+    "tr": "mit; efsane",
+    "definition": "something that many people believe but that does not exist",
+    "example": "That story is a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "optimistic",
+    "pos": "adj",
+    "tr": "iyimser",
+    "definition": "hoping or believing that good things will happen in the future",
+    "example": "She is ___ about the future."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "robot",
+    "pos": "n",
+    "tr": "robot filmi",
+    "definition": "a film about machines that think or act like humans",
+    "example": "We watched a ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "robotic",
+    "pos": "adj",
+    "tr": "robotik",
+    "definition": "related to robots or like a robot",
+    "example": "The factory uses ___ technology."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "romantic film",
+    "pos": "n",
+    "tr": "romantik film",
+    "definition": "a film about romance and emotions between characters",
+    "example": "They watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "science fantasy",
+    "pos": "n",
+    "tr": "bilimsel fantastik film",
+    "definition": "a type of film that combines science fiction and fantasy elements",
+    "example": "The story combines magic and science in a ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "science fiction",
+    "pos": "n",
+    "tr": "bilim kurgu",
+    "definition": "a film with imaginary future, science, and technology",
+    "example": "I enjoy ___ films."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "space adventure",
+    "pos": "n",
+    "tr": "uzay macerası filmi",
+    "definition": "a film where heroes explore space and face dangers",
+    "example": "We watched a ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "space explorations",
+    "pos": "n",
+    "tr": "uzay keşifleri",
+    "definition": "a film about traveling in space to find new places or life",
+    "example": ""
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "superhero",
+    "pos": "n",
+    "tr": "süper kahraman filmi",
+    "definition": "a film with heroes who have special powers and fight against evil",
+    "example": "They watched a ___ film."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "survival",
+    "pos": "n",
+    "tr": "hayatta kalma",
+    "definition": "the act of staying alive in a difficult or dangerous situation",
+    "example": "The story is about ___."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "technological",
+    "pos": "adj",
+    "tr": "teknolojik",
+    "definition": "related to modern machines, tools, or methods",
+    "example": "We saw new ___ developments."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "thriller",
+    "pos": "n",
+    "tr": "gerilim filmi",
+    "definition": "a film that has an exciting and frightening story",
+    "example": "The ___ kept us excited."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "time travel",
+    "pos": "n",
+    "tr": "zaman yolculuğu filmi",
+    "definition": "a type of film where heroes go back or forward in time",
+    "example": "The ___ film took us to the past."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "virtual",
+    "pos": "adj",
+    "tr": "sanal",
+    "definition": "existing or happening on a screen, not in a real place",
+    "example": "We attended a ___ meeting."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "virtual reality",
+    "pos": "n",
+    "tr": "sanal gerçeklik",
+    "definition": "a computer-made world that feels real to see and experience",
+    "example": "We used a ___ headset."
+  },
+  {
+    "grade": 9,
+    "unit": 8,
+    "en": "world-saving",
+    "pos": "adj",
+    "tr": "dünyayı kurtarmayı amaçlayan",
+    "definition": "aiming to make the world a better and safer place",
+    "example": ""
   }
 ]
