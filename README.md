@@ -8,7 +8,7 @@
 
 Sunucuya, hesap açmaya, ücretli API'ye ya da Node/Python kurulumuna gerek yoktur. Yükleme için güncel Chrome, Edge, Firefox veya Safari önerilir; XLSX içe aktarma tarayıcının ZIP sıkıştırmasını açma desteğine bağlıdır.
 
-## Öğretmen (v2.0)
+## Öğretmen (v4.0)
 - Öğretmen alanında sınıf seçin, ardından quiz kapsamındaki üniteleri onay kutularıyla işaretleyin. Tümünü seç ve Temizle düğmeleri vardır. Hem hedefler hem seçenekler işaretli ünitelerden alınır. Üniteler arasında aynı İngilizce kelime ve tür tekrarlanmaz.
 - Varsayılan 20 EN→TR, 20 TR→EN ve 10 EN→EN tanım sorusu, 4 seçenek, A kitapçığıdır. Soru sayısı ve tür filtresi ayarlanabilir.
 - Seçenekler hedefle aynı türdedir. Dar ünite/tür havuzu 4 farklı seçenek veya istenen sayıda hedef sağlamıyorsa sistem uyarır; karışık tür eklemez.
@@ -17,9 +17,9 @@ Sunucuya, hesap açmaya, ücretli API'ye ya da Node/Python kurulumuna gerek yokt
 - Öğretmen paneli herkese açıktır; bu, statik GitHub Pages uygulamasıdır. Gerçek sınavı öğrencilerle aynı bağlantıda önceden paylaşmayın. Quiz üretildiği anda tarayıcı belleğindedir, sunucuya gitmez.
 
 ## Yeni kelime veya sınıf ekleme
-1. kelimeler.xlsx dosyasındaki başlıkları koruyun. Yeni satırlar ekleyin. Her satırda sınıf (9–12), pozitif ünite numarası, İngilizce, Tür, Türkçe, İngilizce Tanım zorunlu.
+1. kelimeler.xlsx dosyasındaki başlıkları koruyun. Yeni satırlar ekleyin. Her satırda sınıf (9–12), pozitif ünite numarası, İngilizce, Tür, Türkçe zorunlu; İngilizce Tanım isteğe bağlı (yalnız tanımı olan kelimeler tanım sorularında yer alır).
 2. Türler: n (isim), adj (sıfat), v (fiil), adv (zarf), phr (ifade), idm (kalıp ifade). Türkçe alternatif karşılıkları noktalı virgülle ayırın.
-3. Örnek Cümle isteğe bağlıdır; boşluk doldurma için hedefin yerine tam olarak üç alt çizgi (___) yazın.
+3. Örnek Cümle isteğe bağlıdır; cümle boşluğu için hedefin yerine tam olarak üç alt çizgi (___) yazın. Cümlesi olmayan kelimelerde harf tamamlama ve Türkçe ipucu kullanılır.
 4. Öğretmen panelinde Excel yükle düğmesini kullanarak güncellenen tam listeyi içe aktarın (yalnız bu cihazda). Yayımlamak için Yayın verisini indir düğmesine basın ve deponun data.js dosyasını indirdiğiniz dosya ile değiştirin. Güncel Excel dosyasını kelimeler.xlsx olarak da değiştirin. data.json, ilk veri setinin okunabilir kopyasıdır; uygulamanın kullandığı yayımlama dosyası data.js'dir.
 5. Doğru sınıf ve ünitelerin listelendiğini doğrulayın. Statik dosyalar değişince sw.js içindeki CACHE sürümünü artırabilirsiniz.
 6. Orijinal liste düğmesi tarayıcıdaki geçici Excel yüklemesini kaldırır ve sitede yayımlanan data.js verisini kullanır.
@@ -36,4 +36,20 @@ Kartları çevir, kelimeyi dinle, test çöz, yaz, eşleştir, boşluk doldur ve
 index.html, style.css, engine.js (quiz kuralları), app.js (arayüz ve çalışma), xlsx.js (Excel okuyucu), quiz-pdf.js (çevrimdışı PDF motoru), pdf-fonts.js (PDF için gömülü DejaVu yazı tipleri), FONT-LICENSE.txt, data.js (yayın verisi), kelimeler.xlsx, data.json, manifest.webmanifest, sw.js ve ikonlar.
 
 ## v1 kullanıcısı için güncelleme
-Eski ZIP dosyanızın yerine yeni ZIP içindeki tüm dosyaları yükleyin. Adres ve localStorage anahtarları değişmediği için aynı alan adındaki çalışma istatistikleri korunur. Daha önce Excel ile özel liste yüklediyseniz bu liste korunur; yeni 384 kelimelik yayımlanan listeyi kullanmak için Öğretmen > Orijinal liste düğmesine basın.
+Eski ZIP dosyanızın yerine yeni ZIP içindeki tüm dosyaları yükleyin. Adres ve localStorage anahtarları değişmediği için aynı alan adındaki çalışma istatistikleri korunur. Daha önce Excel ile özel liste yüklediyseniz bu liste korunur; yeni 2.251 kelimelik yayımlanan listeyi kullanmak için Öğretmen > Orijinal liste düğmesine basın.
+
+
+## v4 — gözden geçirilmiş kelime veri tabanı
+
+| Sınıf | Ünite | Kelime kaydı | İngilizce tanım | Cümle boşluğu |
+|---|---:|---:|---:|---:|
+| 9 | 8 | 384 | 384 | 373 |
+| 10 | 8 | 348 | 348 | 348 |
+| 11 | 10 | 1519 | 1519 | 1519 |
+| Toplam | 26 | 2251 | 2251 | 2240 |
+
+10. ve 11. sınıf bütün kayıtları için İngilizce tanım, Türkçe karşılık, sözcük türü ve üç alt çizgiyle işaretlenmiş hedef kelime içeren örnek cümle bulunur. 10. sınıf taranmış kitap sözlüğünün OCR metni düzeltilmiş, Türkçe karşılıklar ve örnekler düzenlenmiştir. 11. sınıfın 10 kaynak listesindeki sözcüklerin bağlama uygun tanımları ve örnekleri yazılmış; yanlış veya birden fazla türü birleştiren kayıtlar düzeltilmiş, eş anlamlı birleşik başlıklar ayrı maddelere ayrılmıştır. Kaynaktaki Memorial kaydı ayrıca geri eklenmiştir. Aynı İngilizce kelimenin farklı ünitelerdeki farklı anlamları (ör. decline, fire, respect, hand, cold) kendi bağlamında ele alınmıştır. Sözcüğün kaynakta geçen anlamı esas alınır; tüm sözlük anlamları verilmez. Bazı kaynak deyimler standart İngilizce biçimine dönüştürülmüştür.
+
+Kartın arka yüzünde ve soru geribildiriminde tamamlanmış örnek cümle gösterilir. Boşluk doldurma etkinliğinde 10. ve 11. sınıflardaki her kayıt için anlamlı bir cümle bulunur. Excel'deki Örnek Cümle sütununda hedef kelimenin yerinde ___ vardır. Yeni tanımlar ve cümleler eğitim amaçlı hazırlanmıştır; gerçek sınavdan önce öğretmen önizlemesinde çok anlamlı ifadeler ve benzer şıklar kontrol edilmelidir.
+
+GitHub Pages güncellemesi: ZIP'i çıkarıp tüm dosyaları mevcut deponun kök dizinine yükleyin ve eski dosyaların üzerine yazın. Yayın tamamlanınca aynı site adresini yenileyin. Özel Excel listesi varsa Öğretmen > Orijinal liste ile yeni veriye geçin. Aynı tarayıcıdaki çalışma istatistikleri korunur; yazımı veya türü düzeltilen kayıtlar için eski puan yeni anahtara bir kez kopyalanır. Ayrılan yeni eş anlamlı kayıtlarda önceki skor yalnızca ilk karşılığa aktarılır. Tarayıcı verilerini temizlemeyin. 12. sınıf ileride Excel yoluyla eklenebilir.

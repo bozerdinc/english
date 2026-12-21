@@ -5,3 +5,5 @@
 
 .unit-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.unit-check{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;background:#fff}.unit-check:has(input:checked){border-color:#78b2b5;background:#edf7f7}.unit-check input{width:18px;height:18px;flex:none;accent-color:#146f80}.unit-check b,.unit-check small{display:block}.unit-check small{font-size:12px;margin-top:3px}.field select{max-width:100%}
 @media(max-width:620px){.unit-checks{grid-template-columns:1fr}.unit-check{padding:10px}.unit-check small{font-size:11px}}
+
+.example-text{font-size:.93rem;line-height:1.45;font-weight:500;color:var(--muted,#516579);margin:.55rem 0 0;overflow-wrap:anywhere}.cardface .example-text{color:inherit;opacity:.85}
