@@ -7,3 +7,5 @@
 @media(max-width:620px){.unit-checks{grid-template-columns:1fr}.unit-check{padding:10px}.unit-check small{font-size:11px}}
 
 .example-text{font-size:.93rem;line-height:1.45;font-weight:500;color:var(--muted,#516579);margin:.55rem 0 0;overflow-wrap:anywhere}.cardface .example-text{color:inherit;opacity:.85}
+
+.header-links{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}.accesslink{background:#e1f5f2;border:1px solid #70b9ac;color:#104d47;text-decoration:none;font-weight:700;border-radius:10px;padding:.55rem .65rem;white-space:nowrap;font-size:.82rem}.accesslink:focus-visible{outline:3px solid #fdc659;outline-offset:3px}@media(max-width:520px){header{height:auto;min-height:76px;flex-wrap:wrap;gap:.45rem;padding-bottom:.5rem}.header-links{justify-content:flex-start}.accesslink{min-height:44px;display:inline-flex;align-items:center}}

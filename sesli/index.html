@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102637">
+<meta name="description" content="Erişilebilir İngilizce kelime, ses ve collocation çalışma alanı">
+<title>Sesli İngilizce · English Learning Hub</title>
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="../data.js" defer></script>
+<script src="collocations.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Doğrudan çalışma alanına geç</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="back" href="../index.html#home">← Ana site</a>
+    <div class="school">Şarkışla Anadolu İmam Hatip Lisesi</div>
+    <h1>Sesli İngilizce</h1>
+    <p>Kelime ve collocation çalışma alanı</p>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="access-title" class="access-panel">
+    <h2 id="access-title">Görünüm ve ses</h2>
+    <div class="settings-grid">
+      <div class="field">
+        <label for="theme">Renk düzeni</label>
+        <select id="theme"><option value="light">Açık – yüksek kontrast</option><option value="dark">Koyu – yüksek kontrast</option><option value="contrast">Siyah ve sarı</option></select>
+      </div>
+      <div class="field">
+        <label for="font-size">Yazı boyutu</label>
+        <select id="font-size"><option value="100">Normal</option><option value="125">Büyük</option><option value="150">Çok büyük</option><option value="200">En büyük (%200)</option></select>
+      </div>
+      <div class="field">
+        <label for="speed">Ses hızı</label>
+        <select id="speed"><option value="0.65">Çok yavaş</option><option value="0.8">Yavaş</option><option value="1">Normal</option><option value="1.15">Hızlı</option></select>
+      </div>
+      <div class="field">
+        <label for="order">Okuma sırası</label>
+        <select id="order"><option value="both">İngilizce, Türkçe</option><option value="reverse">Türkçe, İngilizce</option><option value="en">Sadece İngilizce</option><option value="tr">Sadece Türkçe</option></select>
+      </div>
+    </div>
+    <details id="voice-details">
+      <summary>Ses seçimi ve erişilebilirlik yardımı</summary>
+      <div class="settings-grid">
+        <div class="field"><label for="voice-en">İngilizce ses</label><select id="voice-en"><option value="">Otomatik (en-GB)</option></select></div>
+        <div class="field"><label for="voice-tr">Türkçe ses</label><select id="voice-tr"><option value="">Otomatik (tr-TR)</option></select></div>
+        <button id="test-en" class="secondary" type="button">İngilizce sesi dene</button>
+        <button id="test-tr" class="secondary" type="button">Türkçe sesi dene</button>
+      </div>
+      <p id="voice-note" class="hint">Sesler cihazınızın tarayıcısından sağlanır.</p>
+      <p class="hint">Tab ve Shift+Tab ile dolaşın. Enter veya Space ile düğmeleri çalıştırın. Escape tuşu sesi durdurur. Telefonunuzda TalkBack veya VoiceOver kullanabilirsiniz. Ses yalnızca siz başlattığınızda çalışır.</p>
+    </details>
+  </section>
+  <section class="selection" aria-labelledby="scope-title">
+    <h2 id="scope-title">Çalışma seçimi</h2>
+    <div class="settings-grid">
+      <div class="field"><label for="grade">Sınıf</label><select id="grade"></select></div>
+      <div class="field"><label for="unit">Ünite</label><select id="unit"></select></div>
+    </div>
+    <nav class="mode-nav" aria-label="Çalışma bölümleri">
+      <button type="button" data-mode="words" aria-pressed="true">Kelime listesi</button>
+      <button type="button" data-mode="collocations" aria-pressed="false"><span lang="en">Collocations</span><small>Kelime birliktelikleri</small></button>
+      <button type="button" data-mode="cards" aria-pressed="false">Sesli kartlar</button>
+      <button type="button" data-mode="quiz" aria-pressed="false">Dinleme testi</button>
+    </nav>
+  </section>
+  <section class="player" aria-label="Ses kontrolü">
+    <div class="player-row">
+      <button id="stop" class="stop" type="button">■ Sesi durdur</button>
+      <p id="audio-status" role="status" aria-live="polite" aria-atomic="true">Ses hazır.</p>
+    </div>
+  </section>
+  <section id="content" tabindex="-1" aria-labelledby="content-title">
+    <h2 id="content-title" tabindex="-1">Kelime listesi</h2>
+    <div id="work"></div>
+  </section>
+</main>
+<footer class="wrap"><p>Öğrenme tercihleri ve çalışma sayıları yalnızca bu tarayıcıda saklanır.</p><a href="../index.html#home">English Learning Hub ana sayfasına dön</a></footer>
+<noscript><p>Bu çalışma alanında ses ve etkileşim için JavaScript etkin olmalıdır.</p></noscript>
+</body>
+</html>
